@@ -1,0 +1,15 @@
+[
+  {
+    "run_id": "RUN-0FB7554C",
+    "status": "Completed",
+    "mode": "Category-Enriched",
+    "target_url": "https://books.toscrape.com/",
+    "pages_processed": 80,
+    "records_extracted": 1000,
+    "duplicates_skipped": 0,
+    "errors_count": 0,
+    "duration_sec": 57.2,
+    "timestamp": "2026-12-06T19:52:20.172173+00:00",
+    "errors": []
+  }
+]
